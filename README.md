@@ -28,4 +28,4 @@ This project is a simple Java application developed to practice **JDBC** and **S
 4. Run the required `MainApp.java` or `StudentManagementApp.java`.
 
 ## Author
-**Romeo G**
+**Rahul G**
